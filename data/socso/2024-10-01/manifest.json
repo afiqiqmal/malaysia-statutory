@@ -1,0 +1,9 @@
+{
+    "title": "SOCSO contribution rate with SKBBK, wage ceiling RM6,000",
+    "effective_from": "2024-10-01",
+    "source": "Employees' Social Security Act 1969 (Act 4): New contribution rate including the Non-Employment Injury Security Scheme (SKBBK)",
+    "source_url": "https://www.perkeso.gov.my/images/lindung/lindung-24-jam/NewContributionRateIncludingSKBBK.pdf",
+    "read_on": "2026-11-25",
+    "sha256": "e76b2a03740f6da4a305919c677d4935a05e9166502e5f06afe1030b7407caa1",
+    "note": "The PDF states no effective date. The date is from PERKESO's Contribution Rate page (https://www.perkeso.gov.my/en/our-services/employer-employee/kadar-caruman.html, read 25 Nov 2026): \"Effective 1 October 2024, PERKESO will enforce a new wage ceiling for contributions from RM5,000 to RM6,000 per month ... the contribution payment for the month of October 2024 and the subsequent months shall be made by the employer according to the new wage ceiling.\" Bands are \"exceed x but do not exceed y\": the lower edge is not part of the band, the upper edge is. The first band is \"Wages up to RM30\"."
+}

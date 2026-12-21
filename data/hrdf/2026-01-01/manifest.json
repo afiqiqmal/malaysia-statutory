@@ -1,0 +1,9 @@
+{
+    "title": "HRD levy rate by registration class",
+    "effective_from": "2026-01-01",
+    "source": "HRD Corp Support Centre, Knowledge Base, Levy: \"Levy Calculation Guideline\"",
+    "source_url": "https://supportcentre.hrdcorp.gov.my/portal/en/kb/articles/hrd-levy",
+    "read_on": "2026-11-25",
+    "sha256": "b391e0d0c37d21b3be0fb1025e51ab80c103790a80cece80fbaaa7b2034db415",
+    "note": "The page states neither the date the rates took effect nor how to round. This package uses them from 1 January 2026 and rounds half up to the sen; both are its own choices. The checksum is of the page text as rendered in a browser."
+}

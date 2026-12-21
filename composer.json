@@ -1,0 +1,39 @@
+{
+    "name": "afiqiqmal/malaysia-statutory",
+    "description": "Malaysian payroll contributions in PHP: EPF (KWSP), SOCSO (PERKESO), EIS (SIP), HRD Corp levy and PCB/MTD, from the official rate tables.",
+    "keywords": ["malaysia", "payroll", "epf", "kwsp", "socso", "perkeso", "eis", "pcb", "mtd", "hrdf"],
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://github.com/afiqiqmal/malaysia-statutory",
+    "authors": [
+        {
+            "name": "Hafiq",
+            "homepage": "https://github.com/afiqiqmal"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/afiqiqmal/malaysia-statutory/issues",
+        "source": "https://github.com/afiqiqmal/malaysia-statutory"
+    },
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Afiqiqmal\\MalaysiaStatutory\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Afiqiqmal\\MalaysiaStatutory\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

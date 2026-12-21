@@ -1,0 +1,3 @@
+registration_class,rate_bp,source_ref
+mandatory,100,"Levy Calculation Guideline, paragraph ""Section 14 of the PSMB Act 2001"": ""Every employer to whom this act applies shall be subject to human resources development levy at 1% of the monthly wage of the employee."""
+optional,50,"Levy Calculation Guideline, paragraph ""Section 15 of the PSMB Act 2001"": ""An employer with less than the required minimum number of employees, may opt to be registered in the class specified in Part II of the First Schedule, and shall pay a levy for each of his employee at the rate of 0.5% of the monthly wages of the employee."""

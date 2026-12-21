@@ -1,0 +1,9 @@
+{
+    "title": "EPF Third Schedule from 1 October 2025",
+    "effective_from": "2025-10-01",
+    "source": "Employees Provident Fund Act 1991, Third Schedule (Jadual Ketiga BI - 1 Oct 2025)",
+    "source_url": "https://www.kwsp.gov.my/documents/d/guest/jadual-ketiga-bi-1-oct-2025",
+    "read_on": "2026-11-25",
+    "sha256": "97bbdfcec7f903eda14bdad451eebb24e929550d4be2c69ce7c20883b9d60005",
+    "note": "The PDF states no effective date. The date is from KWSP's Employer Mandatory Contribution page (https://www.kwsp.gov.my/en/employer/responsibilities/mandatory-contribution): \"Effective 1 October 2025 (October 2025 salary/wage)\". The bands are printed as \"From x to y\"; wage_over_sen is the sen before x. NIL is stored as 0."
+}

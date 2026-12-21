@@ -1,0 +1,9 @@
+{
+    "title": "EIS contribution rate (Act 800), wage ceiling RM6,000",
+    "effective_from": "2024-10-01",
+    "source": "PERKESO, Rate of Contribution Employment Insurance System (Act 800)",
+    "source_url": "https://www.perkeso.gov.my/images/dokumen/151124-Rate%20Contribution%20ACT%20800.pdf",
+    "read_on": "2026-11-25",
+    "sha256": "fa6a0d20ab0b579f215aa6fa0e5ca3d41b16a0790bc9a15ed2e3bed56c3b4036",
+    "note": "The PDF states no effective date. The date is from PERKESO's Contribution Rate page (https://www.perkeso.gov.my/en/our-services/employer-employee/kadar-caruman.html, read 25 Nov 2026), which links this PDF as \"Contribution Rate of Act 800\": \"Effective 1 October 2024, PERKESO will enforce a new wage ceiling for contributions from RM5,000 to RM6,000 per month. The contribution amount that apply to employees with salaries exceeding RM5,000 per month is stated in the Third Schedule, Act 4 and the Second Schedule, Act 800.\" The PDF is an image: its rows were read twice independently (OCR, and by eye from a 400 dpi render) and agree on every row; rows 1 to 54 also equal the Second Schedule of the Act 800 online reprint as at 1 September 2022. Bands are \"exceed x but not exceed y\": the lower edge is not part of the band, the upper edge is. Row 56 is printed in Malay (\"tetapi tidak melebihi\") and is quoted as printed."
+}
