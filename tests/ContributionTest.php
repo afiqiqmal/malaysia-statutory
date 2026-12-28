@@ -83,6 +83,12 @@ final class ContributionTest extends TestCase
         ];
     }
 
+    public function test_nothing_is_deducted_for_injuries_outside_work_before_the_scheme_began(): void
+    {
+        self::assertShares([2975, 10415], MalaysiaStatutory::on('2026-05-31')->socso(600000, SocsoCategory::First, true));
+        self::assertShares([7440, 10415], MalaysiaStatutory::on('2026-06-30')->socso(600000, SocsoCategory::First, true));
+    }
+
     #[DataProvider('socso')]
     public function test_socso(SocsoCategory $category, bool $covered, int $wages, int $employee, int $employer): void
     {

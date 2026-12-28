@@ -17,6 +17,11 @@ use InvalidArgumentException;
  */
 final readonly class MalaysiaStatutory
 {
+    /**
+     * The first contribution month of SKBBK. PERKESO's table shows its share beside rates that are older.
+     */
+    private const SKBBK_FROM = '2026-06-01';
+
     private function __construct(private string $date) {}
 
     /**
@@ -94,7 +99,7 @@ final readonly class MalaysiaStatutory
     /**
      * SOCSO from the contribution table of Act 4.
      *
-     * @param bool $coveredOutsideWork the employee also pays for injuries outside work (SKBBK, LINDUNG 24 JAM)
+     * @param bool $coveredOutsideWork the employee also pays for injuries outside work (SKBBK, LINDUNG 24 JAM), from June 2026
      */
     public function socso(int $wages, SocsoCategory $category = SocsoCategory::First, bool $coveredOutsideWork = false): Contribution
     {
@@ -108,7 +113,7 @@ final readonly class MalaysiaStatutory
         $band = $rates->band('socso_bands', $wages, 'wage_over_sen', 'wage_up_to_sen', ['category' => $category->value])
             ?? throw new RatesUnavailableException('The SOCSO table has no band for these wages.');
         $invalidity = (int) $band['employee_invalidity_sen'];
-        $outsideWork = $coveredOutsideWork ? (int) $band['employee_injury_sen'] : 0;
+        $outsideWork = $coveredOutsideWork && $this->date >= self::SKBBK_FROM ? (int) $band['employee_injury_sen'] : 0;
 
         return new Contribution($wages, $invalidity + $outsideWork, (int) $band['employer_sen'], $rates->from, $band['source_ref'], ['employee_invalidity' => $invalidity, 'employee_outside_work' => $outsideWork]);
     }

@@ -61,7 +61,8 @@ $statutory->epf(550000, bonus: 100000);
 // The employee pays 2% more than required (basis points)
 $statutory->epf(550000, extraEmployee: 200);
 
-// SOCSO second category, and the employee's share for injuries outside work (SKBBK, LINDUNG 24 JAM)
+// SOCSO second category, and the employee's share for injuries outside work (SKBBK, LINDUNG 24 JAM).
+// The share is 0 for months before June 2026, when the scheme began
 $statutory->socso(550000, SocsoCategory::Second, coveredOutsideWork: true);
 
 $statutory->hrdf(550000, HrdfClass::Optional);
